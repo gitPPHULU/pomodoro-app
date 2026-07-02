@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git config *)",
+      "Bash(ssh-keygen *)",
+      "Bash(ssh -T git@github.com)"
+    ]
+  }
+}
