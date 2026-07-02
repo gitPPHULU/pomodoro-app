@@ -3,7 +3,11 @@
     "allow": [
       "Bash(git config *)",
       "Bash(ssh-keygen *)",
-      "Bash(ssh -T git@github.com)"
+      "Bash(ssh -T git@github.com)",
+      "Bash(curl -s -X POST https://api.github.com/user/repos -H 'Authorization: token __CMDSUB_OUTPUT__' -d '{\"name\":\"pomodoro-app\",\"description\":\"番茄钟桌面应用\",\"private\":false}')",
+      "Bash(ssh -vT git@github.com)",
+      "Bash(cat)",
+      "Bash(chmod 600 ~/.ssh/config)"
     ]
   }
 }
